@@ -1,4 +1,4 @@
-# Episode 09 - Advanced TypeScript: keyOf, infer, and Mapping Types
+# Episode 10 - Advanced TypeScript: keyOf, infer, and Mapping Types
 
 In this episode, we will learn keyOf, infer, and Mapping Types.
 
