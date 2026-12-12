@@ -1,0 +1,16 @@
+{
+  "name": "fullstack-typescript-registration-demo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "predev": "npm run build --workspace @demo/contracts",
+    "dev": "concurrently -n API,WEB -c blue,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm run dev --workspace @demo/api",
+    "dev:web": "npm run dev --workspace @demo/web",
+    "typecheck": "npm run typecheck --workspace @demo/contracts && npm run typecheck --workspace @demo/api && npm run typecheck --workspace @demo/web",
+    "build": "npm run build --workspace @demo/contracts && npm run build --workspace @demo/api && npm run build --workspace @demo/web"
+  },
+  "devDependencies": { "concurrently": "^9.1.2", "typescript": "^7.0.0" },
+  "engines": { "node": ">=20" }
+}
